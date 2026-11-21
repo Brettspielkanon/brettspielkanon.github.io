@@ -63,7 +63,7 @@ function gameCard(game) {
         <p class="byline">${game.autoren.map(escapeHtml).join(" · ")}</p>
         <p class="summary">${escapeHtml(game.kurz)}</p>
         <div class="tags">${game.mechaniken.map((value) => `<span class="tag">${escapeHtml(value)}</span>`).join("")}</div>
-        <div class="phase">${escapeHtml(game.aufnahme || "Vorläufig aufgenommen")} · ${escapeHtml(game.beitrag)}</div>
+        <div class="phase">${escapeHtml(game.aufnahme === "Endgültig aufgenommen" ? "Aufgenommen" : "Kandidat – noch nicht aufgenommen")}</div>
       </div>
     </article>
   `;
