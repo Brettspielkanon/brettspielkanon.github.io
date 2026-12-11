@@ -729,7 +729,7 @@ window.BK_LOCAL_GAMES = [
     "aufnahmeweg": null,
     "entscheidungsdatum": null,
     "untersuchungsbericht_url": null,
-    "veroeffentlichungsdatum": null,
+    "veroeffentlichungsdatum": "2026-12-12",
     "entscheidungsbegruendung": null,
     "quellen": [
       {
