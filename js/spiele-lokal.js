@@ -701,5 +701,83 @@ window.BK_LOCAL_GAMES = [
     ],
     "erstellt_am": "2026-12-11",
     "aktualisiert_am": "2026-12-11"
+  },
+  {
+    "id": "zug-um-zug",
+    "titel": "Zug um Zug",
+    "originaltitel": "Ticket to Ride",
+    "alternative_titel": [],
+    "erscheinungsjahr": 2004,
+    "erscheinungsjahr_de": 2004,
+    "autoren": [
+      "Alan R. Moon"
+    ],
+    "verlag_original": "Days of Wonder",
+    "verlag_de": "Days of Wonder",
+    "mechaniken": [
+      "Streckenbau",
+      "Set Collection",
+      "Geheime Aufträge"
+    ],
+    "historische_phase": null,
+    "kurzbeschreibung": "Auf einer Karte Nordamerikas bauen die Spielenden eigene Eisenbahnnetze auf. Sie sammeln passende Wagenkarten, um Strecken zwischen Städten zu beanspruchen, und versuchen, geheime Verbindungsaufträge zu erfüllen. Für gebaute Strecken und erreichte Ziele gibt es Punkte, unerfüllte Aufträge führen zu Abzügen. Die Konkurrenz um Strecken erfordert vorausschauende Planung.",
+    "historischer_beitrag": "Zug um Zug verbindet ältere Prinzipien des Streckenbaus mit dem Sammeln passender Kartensätze und geheimen Verbindungsaufträgen. Im Unterschied zu früheren Eisenbahnspielen wie Union Pacific oder Trans America stehen konkurrierende persönliche Streckennetze und eine überschaubare Aktionsstruktur im Mittelpunkt. Die deutsche Spielekritik von 2004 hob die Verbindung aus einfachen Regeln und taktischen Möglichkeiten hervor. Das Spiel wurde im selben Jahr als Spiel des Jahres ausgezeichnet.\n\nDas Grundkonzept wurde in zahlreichen Folgewerken weiterentwickelt, darunter Zug um Zug: Europa, eine Kinderversion und das 2024 zum Kennerspiel des Jahres nominierte Legacy-Spiel. Für die Spielreihe sind deutsche Turnieraktivitäten bereits 2005 und 2006 sowie 2010 und 2011 dokumentiert. Die langfristige Präsenz in der deutschen Spielkultur macht eine vertiefte Untersuchung sinnvoll. In welchem Umfang das Original unabhängig von seinen Folgewerken spätere Spiele und deutsche Spielgewohnheiten geprägt hat, bleibt zu untersuchen.",
+    "aufnahmestatus": "Kanonkandidat",
+    "methodikversion": null,
+    "katalogversion": null,
+    "untersuchungsdatum": "2026-12-12",
+    "aufnahmeweg": null,
+    "entscheidungsdatum": null,
+    "untersuchungsbericht_url": null,
+    "veroeffentlichungsdatum": null,
+    "entscheidungsbegruendung": null,
+    "quellen": [
+      {
+        "titel": "Days of Wonder, Zug um Zug, deutschsprachige Spielregel, 2004",
+        "url": "https://asmodee-resources.azureedge.net/media/germanyprod/Produkte/Zug%20um%20Zug/Download/ZuZ_REGEL_DE.pdf"
+      },
+      {
+        "titel": "Spiel des Jahres e. V., Zug um Zug, Preisträger 2004, Jurybegründung",
+        "url": "https://www.spiel-des-jahres.de/spiele/zug-um-zug/"
+      },
+      {
+        "titel": "Steffen Stroh, Zug um Zug, H@LL9000, 25.04.2004, ergänzt 28.06.2004",
+        "url": "https://www.hall9000.de/html/spiel/zug_um_zug"
+      },
+      {
+        "titel": "Spiel des Jahres e. V., Union Pacific, Auswahljahrgang 1999, Jurybesprechung",
+        "url": "https://www.spiel-des-jahres.de/spiele/union-pacific/"
+      },
+      {
+        "titel": "Spiel des Jahres e. V., Trans America, Auswahljahrgang 2002, Jurybesprechung",
+        "url": "https://www.spiel-des-jahres.de/en/games/trans-america/"
+      },
+      {
+        "titel": "Days of Wonder, Zug um Zug: Europa, Produktseite, o. J., insbesondere Anmerkungen des Autors",
+        "url": "https://www.daysofwonder.com/de/game/ticket-to-ride-europe/"
+      },
+      {
+        "titel": "Days of Wonder, Zug um Zug – Meine erste Reise, Produktseite, o. J., Anmerkungen des Autors",
+        "url": "https://www.daysofwonder.com/de/game/ticket-to-ride-my-first-journey/"
+      },
+      {
+        "titel": "Spiel des Jahres e. V., Kritikenrundschau: Zug um Zug Legacy – Schieneneinsatzverkehr, 10.04.2024",
+        "url": "https://www.spiel-des-jahres.de/kritikenrundschau-zug-um-zug-legacy-schieneneinsatzverkehr/"
+      },
+      {
+        "titel": "Spiel des Jahres e. V., Jahrgang 2024",
+        "url": "https://www.spiel-des-jahres.de/preistraeger/jahrgang-2024/"
+      },
+      {
+        "titel": "Spielekreis Hiespielchen, Berichte von Turnieren, Reisen und anderen Veranstaltungen, Registereinträge vom 26.08.2005, 01.09.2006, 13.02.2010 und 05.03.2011",
+        "url": "https://www.hiespielchen.de/php/report.php?inc=report&sort=type"
+      },
+      {
+        "titel": "Days of Wonder, Zug um Zug, deutschsprachige Produktseite, o. J., Anmerkungen des Autors",
+        "url": "https://www.daysofwonder.com/de/game/ticket-to-ride/"
+      }
+    ],
+    "erstellt_am": "2026-12-12",
+    "aktualisiert_am": "2026-12-12"
   }
 ];
